@@ -27,6 +27,7 @@ The papers or foil are inserted into mold -forming machines that wrap the papers
 ## Information sources : 
 * online websites 
 * YouTube video 
+https://youtu.be/bnwLu6czYBM
 
 
 
