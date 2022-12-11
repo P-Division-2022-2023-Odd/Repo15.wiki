@@ -21,5 +21,13 @@ The papers or foil are inserted into mold -forming machines that wrap the papers
 * Electromotor 
 * Bearing made 
 
+![H19b284cf61344c018efe4fb7c5c018edQ jpg_300x300](https://user-images.githubusercontent.com/119432137/206914345-9eb99b4d-d993-465f-8c36-a4e6579e9463.jpg)
+![7134505](https://user-images.githubusercontent.com/119432137/206914348-6156d118-3b9d-4dc1-85ef-a515c51dd275.jpg)
+
+## Information sources : 
+* online websites 
+* YouTube video 
+
+
 
 
