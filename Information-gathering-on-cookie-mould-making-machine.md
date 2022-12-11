@@ -13,13 +13,13 @@ Cookie mould are made up of paper or foil like butter paper, aluminum foil and e
 The papers or foil are inserted into mold -forming machines that wrap the papers into a cup shape and add the bottom. The seams of the cups are heated in order to make the cups liquid proof. Finally the machine trims the cups into their final, round shape. 
 
 ## Components of the existing machine 
-Gear box 
-Transducer
-Robot arm 
-Electric panel
-Frequency converter 
-Electromotor 
-Bearing made 
+* Gear box 
+* Transducer
+* Robot arm 
+* Electric panel
+* Frequency converter 
+* Electromotor 
+* Bearing made 
 
 
 
