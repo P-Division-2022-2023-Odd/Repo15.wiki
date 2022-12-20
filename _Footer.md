@@ -12,6 +12,10 @@ https://github.com/P-Division-2022-2023-Odd/Repo15/wiki/4,Cookie-mould-making-ma
 
      https://github.com/P-Division-2022-2023-Odd/Repo15/wiki/3.Information-gathering-on-cookie-mould-making-machine
 
-  3)     
+  3)    01fe22bci027 Mohammed Sadiq Pattankudi
+
+        Reference model for cookie mould making machine 
+
+         
      
       
