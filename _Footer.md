@@ -1,0 +1,5 @@
+1)  # 01fe22bec203 Afnan Gudagi
+   ## ** Gathering Pertinent information**
+
+
+https://github.com/P-Division-2022-2023-Odd/Repo15/wiki/4,Cookie-mould-making-machine-design-and-components
