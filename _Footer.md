@@ -1,4 +1,4 @@
-1)   # 01fe22bec203 Afnan Gudagi
+# 1)   # 01fe22bec203 Afnan Gudagi
    
      ## Gathering Pertinent information
 
@@ -6,8 +6,10 @@
 https://github.com/P-Division-2022-2023-Odd/Repo15/wiki/4,Cookie-mould-making-machine-design-and-components
 
 
-2)   01fe22bec204 Arpita Angadi
+# 2)   # 01fe22bec204 Arpita Angadi
 
-     Information gathering on cookie mould making machine
+     ## Information gathering on cookie mould making machine
+
+     https://github.com/P-Division-2022-2023-Odd/Repo15/wiki/3.Information-gathering-on-cookie-mould-making-machine
      
       
