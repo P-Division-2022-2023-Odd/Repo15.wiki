@@ -12,12 +12,14 @@ https://github.com/P-Division-2022-2023-Odd/Repo15/wiki/4,Cookie-mould-making-ma
 
      https://github.com/P-Division-2022-2023-Odd/Repo15/wiki/3.Information-gathering-on-cookie-mould-making-machine
 
-#   3)   #  01fe22bci027 Nikhil Deshpande
+# #   3)   #  01fe22bci017 Nikhil Deshpande
 
-        ## Reference model for cookie mould making machine 
+##         ## Reference model for cookie mould making machine 
 
         https://github.com/P-Division-2022-2023-Odd/Repo15/wiki/5.Reference-model-for-cookie-mould-making-machine
      
-     4)        
+     4)      01fe22bci027 Mohammed Sadiq Pattankudi
+
+                  
      
       
