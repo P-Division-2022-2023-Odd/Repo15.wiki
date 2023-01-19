@@ -5,4 +5,5 @@
 
 # Circuit Diagram: 
 
-![circuit diagram](https://user-images.githubusercontent.com/119283060/212596162-d4750a5e-58c7-4c11-b38f-9017f8e2a6e8.png)
+![Screenshot (11)](https://user-images.githubusercontent.com/119283060/213414895-290036ff-2559-4425-b15e-f96eb6b75c72.png)
+
